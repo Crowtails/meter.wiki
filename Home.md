@@ -22,7 +22,7 @@ Just use the installer.
 ### HPS in / DPS in
 ![](https://cdn.discordapp.com/attachments/699668994336096297/722473148125020183/dpsin_hpsin.PNG)
 ### HPS out
-https://cdn.discordapp.com/attachments/699668994336096297/722473124905353296/hpsout.PNG
+![](https://cdn.discordapp.com/attachments/699668994336096297/722473124905353296/hpsout.PNG)
 
 ## Details
 ![](https://cdn.discordapp.com/attachments/699668994336096297/722473143121477672/detail_menu.PNG)
@@ -32,7 +32,7 @@ https://cdn.discordapp.com/attachments/699668994336096297/722473124905353296/hps
 ### HPS
 ![](https://cdn.discordapp.com/attachments/699668994336096297/722473141141635205/detail_hpsout.PNG)
 ### DPSin
-https://cdn.discordapp.com/attachments/699668994336096297/722473140323745878/detail_dpsin.PNG
+![](https://cdn.discordapp.com/attachments/699668994336096297/722473140323745878/detail_dpsin.PNG)
 ### HPSin
 
 ## Raid
