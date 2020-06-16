@@ -1,5 +1,5 @@
 # Features
-Realtime and archive statistics for crowfall:
+Realtime and archive statistics for [Crowfall](https://crowfall.com/en-US/):
  * Detail DMG/DMGin/Heal/Healin Skills->Target incl. crit and skill-tooltip
  * DMG type out
  * DMG type in
