@@ -1,5 +1,7 @@
 Special thanks to the guild "[nordic marauders](https://community.crowfall.com/topic/25682-deutsch-nm-nordic-marauders/)" for testing this application. 
 
+[<<<<< download >>>>>](https://github.com/Crowtails/meter/releases)
+
 # Features
 Realtime and archive statistics for [Crowfall](https://crowfall.com/en-US/):
  * Detail DMG/DMGin/Heal/Healin Skills->Target incl. crit and skill-tooltip
