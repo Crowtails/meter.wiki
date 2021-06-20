@@ -1,4 +1,4 @@
-Special thanks to the guild "[nordic marauders](https://community.crowfall.com/topic/25682-deutsch-nm-nordic-marauders/)" for testing this application. 
+Special thanks to the guild nordic marauders for testing this application. 
 
 [<<<<< download >>>>>](https://github.com/Crowtails/meter/releases)
 
